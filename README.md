@@ -1,6 +1,6 @@
 # Daniel Salzberg
 
-**VP of Operations at BioMech Health · Founder, Salzberg & Associates, LLC · CPHIMS · MBA, East Carolina University · Richmond, Virginia**
+**VP of Operations at BioMech Health · Founder, Salzberg & Associates, LLC · MBA, East Carolina University · Richmond, Virginia**
 
 Healthcare technology and operations executive in Richmond, Virginia, with about 25 years of experience turning clinical needs into technology that works in the real world. My focus is practical: start with the workflow, measure what matters, and make the right thing easy for clinicians to do.
 
@@ -18,6 +18,7 @@ Healthcare technology and operations executive in Richmond, Virginia, with about
 
 ### Writing
 My series **Healthcare, Measured** covers healthcare technology, operations, and leadership.
+- [Giving AI Better Inputs](https://danielsalzberg.com/articles/giving-ai-better-inputs/)
 - [What Makes a Movement Measure a Real Biomarker](https://danielsalzberg.com/articles/what-makes-a-movement-measure-a-real-biomarker/)
 - [Functional Testing Can Happen at Home](https://danielsalzberg.com/articles/functional-testing-at-home/)
 - [Movement Is the Vital Sign We Aren't Measuring](https://danielsalzberg.com/articles/movement-the-missing-vital-sign/)
